@@ -8,8 +8,8 @@
     {
       "name": "seclynx-security-review",
       "source": "./plugins/security-review",
-      "description": "Review security findings, prioritize cyber risks and prepare cybersecurity reports from GitHub, Cloudflare and Supabase evidence in SecLynx.",
-      "version": "1.1.1"
+      "description": "Review security findings, prioritize cyber risks and prepare cybersecurity reports using read-only evidence from GitHub, Cloudflare and Supabase in SecLynx.",
+      "version": "1.2.0"
     }
   ]
 }

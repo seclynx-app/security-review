@@ -1,6 +1,6 @@
 # Security Review by SecLynx
 
-[Explore the nine skills](plugins/security-review/README.md) for release security, cyber risk and audit evidence. This repository contains the Claude plugin and its marketplace entry.
+[Explore the nine skills](plugins/security-review/README.md) for release security, cyber risk and audit evidence. For example, ask for a monthly cybersecurity report that distinguishes missing checks from passed checks. The plugin uses read-only SecLynx evidence.
 
 ## Install from GitHub
 
@@ -14,3 +14,7 @@ For Claude Code, run these commands in the Claude Code prompt.
 ```
 
 [Connection instructions](https://seclynx.com/connect) · [Administrator guide](https://seclynx.com/connect/claude-admin) · [Privacy](https://seclynx.com/privacy) · [License](plugins/security-review/LICENSE)
+
+## Test coverage
+
+[Example searches by task](KEYWORDS.md) · [Machine-readable query set](KEYWORDS.json)

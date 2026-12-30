@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "product": "Security Review by SecLynx",
+  "version": "1.2.0",
+  "counts": {
+    "queries": 92,
+    "active_in_manifest": 40,
+    "additional_test_queries": 52
+  },
+  "active_manifest_keywords": [
+    "security",
+    "cyber",
+    "cybersecurity",
+    "cyber security",
+    "security review",
+    "cyber risk",
+    "cybersecurity report",
+    "application security",
+    "website security",
+    "security posture",
+    "security findings",
+    "SecLynx",
+    "cyber risk assessment",
+    "cybersecurity risk",
+    "security report",
+    "weekly security report",
+    "monthly security report",
+    "release security",
+    "deployment security",
+    "release readiness",
+    "CI/CD security",
+    "GitHub security",
+    "pull request security",
+    "PR review",
+    "GitHub Actions",
+    "dependency security",
+    "Dependabot",
+    "vulnerability management",
+    "patch prioritization",
+    "cloud security",
+    "Cloudflare",
+    "DDoS monitoring",
+    "Cloudflare alerts",
+    "Supabase security",
+    "database security",
+    "row level security",
+    "security audit",
+    "ISO 27001",
+    "audit readiness",
+    "compliance evidence"
+  ],
+  "skills": [
+    {
+      "skill": "security-review",
+      "terms": [
+        "security",
+        "security review",
+        "application security",
+        "website security",
+        "security posture",
+        "security findings",
+        "SecLynx"
+      ],
+      "additional_test_queries": [
+        "app security review",
+        "failed security checks",
+        "deferred findings",
+        "security remediation plan",
+        "security coverage gaps",
+        "what to fix first"
+      ],
+      "sample": "What should I fix first in my app’s security?",
+      "expected": "Rank recorded failures and name the evidence needed to close each one."
+    },
+    {
+      "skill": "cyber-risk",
+      "terms": [
+        "cyber",
+        "cybersecurity",
+        "cyber security",
+        "cyber risk",
+        "cyber risk assessment",
+        "cybersecurity risk"
+      ],
+      "additional_test_queries": [
+        "cybersecurity assessment",
+        "business risk brief",
+        "cybersecurity posture",
+        "cyber risk management",
+        "cyber risk prioritization",
+        "cybersecurity for founders"
+      ],
+      "sample": "What cyber risk deserves the founder’s attention this week?",
+      "expected": "Distinguish measured failures from possible business impact."
+    },
+    {
+      "skill": "security-report",
+      "terms": [
+        "cybersecurity report",
+        "security report",
+        "weekly security report",
+        "monthly security report"
+      ],
+      "additional_test_queries": [
+        "cybersecurity reporting",
+        "cyber risk report",
+        "security activity summary",
+        "security trends",
+        "security metrics",
+        "executive security summary"
+      ],
+      "sample": "Prepare a monthly cybersecurity report. Is the period complete?",
+      "expected": "State the reporting window and avoid comparing incomplete periods."
+    },
+    {
+      "skill": "release-security",
+      "terms": [
+        "release security",
+        "deployment security",
+        "release readiness",
+        "CI/CD security"
+      ],
+      "additional_test_queries": [
+        "deployment readiness",
+        "security gates",
+        "release checks",
+        "production verification",
+        "deployment verification",
+        "failed CI checks"
+      ],
+      "sample": "Do the security checks cover the exact revision I want to deploy?",
+      "expected": "Match the result to the requested revision and separate deployment evidence."
+    },
+    {
+      "skill": "pull-request-review",
+      "terms": [
+        "GitHub security",
+        "pull request security",
+        "PR review",
+        "GitHub Actions"
+      ],
+      "additional_test_queries": [
+        "pull request review",
+        "PR security checks",
+        "GitHub PR approval",
+        "merge readiness",
+        "GitHub CI checks",
+        "merge checks"
+      ],
+      "sample": "Does the approval cover the latest commit on this pull request?",
+      "expected": "Match approvals to the current head commit."
+    },
+    {
+      "skill": "dependency-triage",
+      "terms": [
+        "dependency security",
+        "Dependabot",
+        "vulnerability management",
+        "patch prioritization"
+      ],
+      "additional_test_queries": [
+        "dependency vulnerabilities",
+        "security advisories",
+        "vulnerability triage",
+        "open dependency alerts",
+        "patch planning",
+        "package updates"
+      ],
+      "sample": "Which open Dependabot alerts have an available patch?",
+      "expected": "Use reported versions and flag any missing installation evidence."
+    },
+    {
+      "skill": "cloud-security",
+      "terms": [
+        "cloud security",
+        "Cloudflare",
+        "DDoS monitoring",
+        "Cloudflare alerts"
+      ],
+      "additional_test_queries": [
+        "DDoS alerts",
+        "website monitoring",
+        "traffic spike",
+        "incident timeline",
+        "cloud configuration review",
+        "service impact"
+      ],
+      "sample": "Did the Cloudflare alert coincide with service errors?",
+      "expected": "Separate notification delivery, traffic observations and impact."
+    },
+    {
+      "skill": "supabase-security",
+      "terms": [
+        "Supabase security",
+        "database security",
+        "row level security"
+      ],
+      "additional_test_queries": [
+        "Supabase RLS",
+        "RLS coverage",
+        "storage permissions",
+        "Supabase storage",
+        "database configuration review"
+      ],
+      "sample": "What does the Supabase report tell us about row level security coverage?",
+      "expected": "State the denominator when available and distinguish settings from tested policies."
+    },
+    {
+      "skill": "audit-readiness",
+      "terms": [
+        "security audit",
+        "ISO 27001",
+        "audit readiness",
+        "compliance evidence"
+      ],
+      "additional_test_queries": [
+        "ISO 27001 readiness",
+        "control evidence",
+        "overdue reviews",
+        "cybersecurity audit",
+        "audit checklist"
+      ],
+      "sample": "Which ISO 27001 controls need fresh evidence?",
+      "expected": "Identify evidence gaps and review dates without asserting certification."
+    }
+  ]
+}
