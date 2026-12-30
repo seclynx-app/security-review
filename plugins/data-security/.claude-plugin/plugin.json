@@ -35,5 +35,9 @@
     "data security remediation",
     "data security report"
   ],
-  "privacyPolicyUrl": "https://seclynx.com/privacy"
+  "privacyPolicyUrl": "https://seclynx.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://seclynx.com/connect/data-security",
+  "documentationUrl": "https://seclynx.com/connect/data-security",
+  "termsOfServiceUrl": "https://seclynx.com/terms"
 }
