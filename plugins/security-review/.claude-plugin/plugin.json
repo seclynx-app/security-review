@@ -1,7 +1,7 @@
 {
   "name": "seclynx-security-review",
   "displayName": "Security Review by SecLynx",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Review security findings, prioritize cyber risks and prepare cybersecurity reports from GitHub, Cloudflare and Supabase evidence in SecLynx.",
   "author": {
     "name": "SecLynx",
@@ -21,5 +21,6 @@
     "Cloudflare",
     "Supabase",
     "ISO 27001"
-  ]
+  ],
+  "privacyPolicyUrl": "https://seclynx.com/privacy"
 }
