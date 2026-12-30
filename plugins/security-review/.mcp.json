@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seclynx": {
+      "type": "http",
+      "url": "https://seclynx.com/mcp"
+    }
+  }
+}
