@@ -1,7 +1,7 @@
 {
   "name": "seclynx-data-security",
   "displayName": "Data Security by SecLynx",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Data security and database protection workflows: review authorized Supabase row-level security and storage exposure, backup and recovery evidence, configuration changes and monitoring coverage with SecLynx. Start free.",
   "author": {
     "name": "SecLynx",
