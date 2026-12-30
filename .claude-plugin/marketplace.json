@@ -21,7 +21,7 @@
       "name": "seclynx-data-security",
       "source": "./plugins/data-security",
       "description": "Data security, database access, storage and backup evidence review for an authorized SecLynx project.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ],
   "metadata": {

@@ -1,13 +1,15 @@
 # Data Security by SecLynx
 
-Connect your own authorized database project, inspect aggregate security evidence and track what needs attention. This is a distinct data security workbench, not a generic security review or vulnerability scanner. The remote connector is read-only and uses the SecLynx service. It never returns customer table rows, credentials, policy text or private object contents.
+Connect your own authorized database project, inspect aggregate security evidence and track what needs attention. This is a distinct data security workbench, not a generic security review or vulnerability scanner. The remote connector is read-only and uses the SecLynx service. It never returns customer table rows, authentication secrets, policy text or private object contents.
 
-## Start free
+## Using SecLynx evidence
 
-1. Install from the SecLynx Claude marketplace or install from the directory once approved.
-2. Sign in to SecLynx. If you do not use GitHub, choose Start without a repository in Connections, then open https://seclynx.com/app/data-security-setup and save the single aggregate count result. Existing project owners use their project Supabase snapshot or eligible managed connection. Recurring collection is available for eligible connected projects; the standalone Free snapshot is manual. The connector cannot grant provider permissions itself.
-3. Connect the Data Security MCP server and explicitly choose just that owned project or the standalone database snapshot. Fictional demo access is available without a project; setup-only access cannot retrieve project records.
-4. Ask for a database security audit. Review the evidence dates, access flags, intended public buckets, backup ages and monitoring coverage. Use the first-party workspace for changes or additional access.
+Data Security offers a fictional demonstration and an optional account connection to an owner-selected project. A standalone Free account supports a manually saved aggregate snapshot without a repository. Existing projects may have recorded provider evidence and recurring collection when eligible. Users make account and access choices in SecLynx; the remote connector cannot grant provider access or collect evidence on its own. The public preview does not save a snapshot. Each result is limited to the authorized project and applicable plan.
+
+Example questions:
+- Review my selected database security evidence.
+- Compare observed storage exposure with my intended public asset count.
+- Assess the freshness of backup evidence and identify missing recovery proof.
 
 ## Seven read-only tools
 
@@ -46,6 +48,21 @@ Connect your own authorized database project, inspect aggregate security evidenc
 
 ## What this does not do
 
-No live database query from Claude, exploitation, SQL execution, credential collection, automatic edits, backup creation, restores or breach confirmation. Some providers require separately authorized setup; AWS RDS backup evidence is limited to recorded collector metadata. Supabase database backups do not include Storage objects. A recorded flag is a review candidate, not proof of disclosure. The free plan includes the existing supported project/retention limits; paid plan information and provider configuration are managed in the SecLynx website, not in this plugin. [Pricing](https://seclynx.com/pricing) · [Connection guide](https://seclynx.com/connect/data-security) · [Privacy](https://seclynx.com/privacy) · [Terms](https://seclynx.com/terms).
+No live database query from Claude, exploitation, SQL execution, collection of authentication secrets, automatic edits, backup creation, restores or breach confirmation. Some providers require separately authorized setup; AWS RDS backup evidence is limited to recorded collector metadata. Supabase database backups do not include Storage objects. A recorded flag is a review candidate, not proof of disclosure. The free plan includes the existing supported project/retention limits; paid plan information and provider configuration are managed in the SecLynx website, not in this plugin. [Pricing](https://seclynx.com/pricing) · [Connection guide](https://seclynx.com/connect/data-security) · [Privacy](https://seclynx.com/privacy) · [Terms](https://seclynx.com/terms).
 
 [Discovery and routing examples](KEYWORDS.md) · [Machine-readable test cases](KEYWORDS.json) · [License](LICENSE)
+
+## Documentation for human review
+
+These references are for readers who want to check the technical background. The plugin does not retrieve or execute instructions from them.
+- [Amazon RDS recovery documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIT.html)
+- [Amazon RDS backup documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html)
+- [SecLynx Supabase evidence](https://seclynx.com/features/supabase)
+- [SecLynx privacy policy](https://seclynx.com/privacy)
+- [Supabase database overview](https://supabase.com/docs/guides/database/overview)
+- [Supabase row-level security](https://supabase.com/docs/guides/database/postgres/row-level-security)
+- [Supabase backups](https://supabase.com/docs/guides/platform/backups)
+- [Supabase Storage access control](https://supabase.com/docs/guides/storage/security/access-control)
+- [CISA ransomware readiness guide](https://www.cisa.gov/stopransomware/ransomware-guide)
+- [PostgreSQL privileges](https://www.postgresql.org/docs/current/ddl-priv.html)
+- [PostgreSQL row security](https://www.postgresql.org/docs/current/ddl-rowsecurity.html)
