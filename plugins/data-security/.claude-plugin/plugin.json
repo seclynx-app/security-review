@@ -1,0 +1,39 @@
+{
+  "name": "seclynx-data-security",
+  "displayName": "Data Security by SecLynx",
+  "version": "1.0.0",
+  "description": "Data security and database protection workflows: review authorized Supabase row-level security and storage exposure, backup and recovery evidence, configuration changes and monitoring coverage with SecLynx. Start free.",
+  "author": {
+    "name": "SecLynx",
+    "url": "https://seclynx.com",
+    "email": "info@seclynx.com"
+  },
+  "homepage": "https://seclynx.com/connect/data-security",
+  "repository": "https://github.com/seclynx-app/security-review",
+  "license": "LicenseRef-SecLynx-Plugin",
+  "keywords": [
+    "data security",
+    "database security",
+    "data protection",
+    "data security monitoring",
+    "database security audit",
+    "Supabase security",
+    "row level security",
+    "RLS audit",
+    "storage security",
+    "data exposure assessment",
+    "data breach readiness",
+    "database permissions",
+    "least privilege",
+    "tenant isolation",
+    "database backup security",
+    "object storage backup",
+    "disaster recovery readiness",
+    "restore verification",
+    "Amazon RDS backup",
+    "database security drift",
+    "data security remediation",
+    "data security report"
+  ],
+  "privacyPolicyUrl": "https://seclynx.com/privacy"
+}

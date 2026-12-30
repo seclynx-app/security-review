@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "product": "Data Security by SecLynx",
+  "version": "1.0.0",
+  "active_manifest_keywords": [
+    "data security",
+    "database security",
+    "data protection",
+    "data security monitoring",
+    "database security audit",
+    "Supabase security",
+    "row level security",
+    "RLS audit",
+    "storage security",
+    "data exposure assessment",
+    "data breach readiness",
+    "database permissions",
+    "least privilege",
+    "tenant isolation",
+    "database backup security",
+    "object storage backup",
+    "disaster recovery readiness",
+    "restore verification",
+    "Amazon RDS backup",
+    "database security drift",
+    "data security remediation",
+    "data security report"
+  ],
+  "skills": [
+    {
+      "skill": "data-security-audit",
+      "terms": [
+        "Data security assessment",
+        "data protection audit",
+        "data security posture"
+      ],
+      "sample": "Audit my app's data security and identify what we need to protect first.",
+      "expected": "A one-page evidence register with observation source/time, scope, review flags, backup gaps, owner action and verification condition."
+    },
+    {
+      "skill": "database-security",
+      "terms": [
+        "database security",
+        "database security audit",
+        "database protection"
+      ],
+      "sample": "Is my database secure? Which access settings should I review first?",
+      "expected": "Coverage, count categories, freshness, known limitations and the top three verification tasks."
+    },
+    {
+      "skill": "supabase-security",
+      "terms": [
+        "Supabase security",
+        "Supabase security audit",
+        "Supabase database security"
+      ],
+      "sample": "Help me connect Supabase and see whether the first security check worked.",
+      "expected": "Selected project, connection mode, count freshness, next step to complete connection. If setup is incomplete, state exactly what is missing."
+    },
+    {
+      "skill": "row-level-security",
+      "terms": [
+        "row level security",
+        "RLS audit",
+        "Postgres RLS"
+      ],
+      "sample": "Review RLS on my Supabase database; which policies need attention?",
+      "expected": "RLS coverage table with separate flags, intended access assumptions, and negative/positive test checklist."
+    },
+    {
+      "skill": "postgres-privileges",
+      "terms": [
+        "PostgreSQL security",
+        "database permissions",
+        "database access control"
+      ],
+      "sample": "Check PostgreSQL database grants and anonymous access risks.",
+      "expected": "Role-specific review matrix of signals, unknowns, and owner checks; no broad revoke instructions."
+    },
+    {
+      "skill": "storage-bucket-security",
+      "terms": [
+        "storage security",
+        "storage bucket security",
+        "Supabase storage security"
+      ],
+      "sample": "How many of my storage buckets are public, and should I worry?",
+      "expected": "Observed and intended public counts, overage, wide-read indicators, and safe verification checklist."
+    },
+    {
+      "skill": "data-exposure-review",
+      "terms": [
+        "data exposure",
+        "data leakage risk",
+        "data breach prevention"
+      ],
+      "sample": "Could my database or storage be exposing sensitive customer data?",
+      "expected": "Exposure hypotheses with severity rationale, evidence confidence, owner verification and incident escalation criteria."
+    },
+    {
+      "skill": "tenant-isolation",
+      "terms": [
+        "tenant isolation",
+        "multi tenant security",
+        "cross tenant data access"
+      ],
+      "sample": "Help me verify that users from one workspace cannot read another workspace's data.",
+      "expected": "Synthetic tenant access matrix with expected outcomes, findings and exact retest evidence needed."
+    },
+    {
+      "skill": "least-privilege",
+      "terms": [
+        "least privilege",
+        "access privilege review",
+        "data access governance"
+      ],
+      "sample": "Help me reduce excessive permissions without breaking our app.",
+      "expected": "A before/after intended-access matrix, candidate review actions and regression checks."
+    },
+    {
+      "skill": "database-backup-security",
+      "terms": [
+        "database backup security",
+        "database backups",
+        "backup monitoring"
+      ],
+      "sample": "Are our database backups recent enough for our business?",
+      "expected": "Per-source latest backup, age, objective and observed/unknown status, plus missing retention evidence."
+    },
+    {
+      "skill": "object-storage-backup",
+      "terms": [
+        "object storage backup",
+        "storage backup security",
+        "file backup protection"
+      ],
+      "sample": "Does our database backup also protect our uploaded files?",
+      "expected": "Storage backup age and target, independent coverage unknowns, proposed isolated recovery evidence."
+    },
+    {
+      "skill": "disaster-recovery",
+      "terms": [
+        "disaster recovery",
+        "data recovery readiness",
+        "RPO RTO"
+      ],
+      "sample": "Are we ready to recover from a database incident?",
+      "expected": "Objective-versus-evidence matrix, unknown RTO, and a prioritized rehearsal plan."
+    },
+    {
+      "skill": "restore-verification",
+      "terms": [
+        "restore testing",
+        "backup restore verification",
+        "recovery testing"
+      ],
+      "sample": "Can we prove that our last backup can actually be restored?",
+      "expected": "Restore evidence age, reported outcome, verification gaps and rehearsal checklist with explicit success conditions."
+    },
+    {
+      "skill": "aws-rds-security",
+      "terms": [
+        "AWS database security",
+        "Amazon RDS security",
+        "RDS backup monitoring"
+      ],
+      "sample": "Review the backup security of our RDS database.",
+      "expected": "RDS evidence source, timestamp, freshness and actionable gaps; label metadata limits."
+    },
+    {
+      "skill": "data-security-monitoring",
+      "terms": [
+        "data security monitoring",
+        "continuous database monitoring",
+        "database security alerts"
+      ],
+      "sample": "Are you monitoring my database every day, or have checks stopped?",
+      "expected": "Monitoring health table with source, latest run, permitted retention and action to reconnect or verify."
+    },
+    {
+      "skill": "data-security-drift",
+      "terms": [
+        "data security drift",
+        "database configuration drift",
+        "permission drift"
+      ],
+      "sample": "Have public buckets or RLS-off tables increased since the last release?",
+      "expected": "Before/after timestamps, comparable fields and count deltas, missing fields and verification steps."
+    },
+    {
+      "skill": "data-security-remediation",
+      "terms": [
+        "data security remediation",
+        "database security hardening",
+        "data protection recommendations"
+      ],
+      "sample": "What should I fix first, and how can I avoid breaking the application?",
+      "expected": "Prioritized remediation queue, impact and regression tests, owner decision and closure criteria."
+    },
+    {
+      "skill": "data-security-retest",
+      "terms": [
+        "database security retest",
+        "security remediation verification",
+        "data protection verification"
+      ],
+      "sample": "Did our recent database security fix resolve the risks?",
+      "expected": "Before/after delta, remaining review flags, test evidence status, and 'candidate' or 'unverified' closure."
+    },
+    {
+      "skill": "data-breach-readiness",
+      "terms": [
+        "data breach readiness",
+        "data breach response",
+        "data incident preparedness"
+      ],
+      "sample": "What would we need to do if customer data were exposed?",
+      "expected": "Incident readiness brief, confidence, evidence gaps, decision owners and urgent next review actions."
+    },
+    {
+      "skill": "data-protection-controls",
+      "terms": [
+        "data protection",
+        "data safeguards",
+        "data security controls"
+      ],
+      "sample": "Create a data protection checklist for our SaaS business.",
+      "expected": "Control register with evidence, scope, gap, owner and review date. No certification."
+    },
+    {
+      "skill": "data-security-report",
+      "terms": [
+        "data security report",
+        "database security report",
+        "data security risk report"
+      ],
+      "sample": "Prepare a weekly data security report for our founder.",
+      "expected": "Executive summary, evidence table, top three risks, next owner checks and monitoring status."
+    },
+    {
+      "skill": "data-security-launch-gate",
+      "terms": [
+        "database release security",
+        "data security release review",
+        "RLS change review"
+      ],
+      "sample": "Should we release after changing database access policies?",
+      "expected": "Release decision support: evidence fresh/unknown, risk candidates, required tests, and owner approval checklist."
+    }
+  ],
+  "purpose": "Relevant search and routing QA only; no claim about directory indexing or search volume."
+}
