@@ -1,0 +1,25 @@
+{
+  "name": "seclynx-security-review",
+  "displayName": "Security Review by SecLynx",
+  "version": "1.1.0",
+  "description": "Review security findings, prioritize cyber risks and prepare cybersecurity reports from GitHub, Cloudflare and Supabase evidence in SecLynx.",
+  "author": {
+    "name": "SecLynx",
+    "url": "https://seclynx.com"
+  },
+  "homepage": "https://seclynx.com/connect",
+  "repository": "https://github.com/seclynx-app/security-review",
+  "license": "LicenseRef-SecLynx-Plugin",
+  "keywords": [
+    "security",
+    "cyber",
+    "cybersecurity",
+    "application security",
+    "website security",
+    "security audit",
+    "GitHub",
+    "Cloudflare",
+    "Supabase",
+    "ISO 27001"
+  ]
+}
