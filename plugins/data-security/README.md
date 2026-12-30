@@ -5,8 +5,8 @@ Connect your own authorized database project, inspect aggregate security evidenc
 ## Start free
 
 1. Install from the SecLynx Claude marketplace or install from the directory once approved.
-2. Sign in to SecLynx and create a free project (no repository required). Use the built-in free Supabase aggregate snapshot or available authorized managed connection. Set up recurring collection according to the provider and plan; the connector cannot grant provider permissions itself.
-3. Connect the Data Security MCP server and explicitly choose just that owned project. Fictional demo access is available without a project; setup-only access cannot retrieve project records.
+2. Sign in to SecLynx. If you do not use GitHub, choose Start without a repository in Connections, then open https://seclynx.com/app/data-security-setup and save the single aggregate count result. Existing project owners use their project Supabase snapshot or eligible managed connection. Recurring collection is available for eligible connected projects; the standalone Free snapshot is manual. The connector cannot grant provider permissions itself.
+3. Connect the Data Security MCP server and explicitly choose just that owned project or the standalone database snapshot. Fictional demo access is available without a project; setup-only access cannot retrieve project records.
 4. Ask for a database security audit. Review the evidence dates, access flags, intended public buckets, backup ages and monitoring coverage. Use the first-party workspace for changes or additional access.
 
 ## Seven read-only tools
