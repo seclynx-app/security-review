@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seclynx-data-security": {
+      "type": "http",
+      "url": "https://seclynx.com/mcp/data-security"
+    }
+  }
+}
