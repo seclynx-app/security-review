@@ -39,16 +39,6 @@ For one event, ask “Build an ISO27001 evidence log. Which decisions and origin
 
 This workflow cannot verify organization-wide compliance or issue a certificate. For broader control reviews, see [Security Review by SecLynx](https://github.com/seclynx-app/security-review/tree/main/plugins/security-review).
 
-## Installation
-
-If you received a ZIP, use a Claude client that supports plugin archives. After this version is published to the SecLynx GitHub marketplace, you can install it in Claude Code.
-
-```text
-/plugin install seclynx-cyber-security --marketplace seclynx-app/security-review
-```
-
-With the SecLynx marketplace already configured, use `/plugin install seclynx-cyber-security@seclynx`. In Claude clients that accept plugin archives, upload the plugin ZIP and enable its connector. Organization policies can limit installation. A previously configured custom connection may have a different name. Check the exact endpoint before granting access.
-
 ## Connect your project
 
 1. Enable **Cyber Security by SecLynx** in a supported Claude client. The included remote connection points to [SecLynx Cyber](https://seclynx.com/mcp/cyber). If you already have that connection, check which projects it can access.
