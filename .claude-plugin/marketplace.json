@@ -1,0 +1,15 @@
+{
+  "name": "seclynx",
+  "owner": {
+    "name": "SecLynx",
+    "url": "https://seclynx.com"
+  },
+  "plugins": [
+    {
+      "name": "seclynx-security-review",
+      "source": "./plugins/security-review",
+      "description": "Review security findings, prioritize cyber risks and prepare cybersecurity reports from GitHub, Cloudflare and Supabase evidence in SecLynx.",
+      "version": "1.1.0"
+    }
+  ]
+}
