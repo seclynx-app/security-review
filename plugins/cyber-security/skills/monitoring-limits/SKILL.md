@@ -20,7 +20,7 @@ Use the language of the request. Do not read a project, infer a plan or send a r
 
 ## Deliverable
 
-Give the lowest fitting option or a non-billing remedy, the binding constraint and one limitation that stays unchanged. When uncertain, give the comparison link without a price quote.
+Give the lowest fitting option or a non-billing remedy, the binding constraint and one limitation that stays unchanged. When uncertain, direct the user to the SecLynx plan comparison without quoting a price.
 
 ## Worked example
 

@@ -27,7 +27,7 @@ Check the scope in step 1 before reading any data. For live work use only the Cy
 
 5. Distinguish human statements from observations. Use “requested” for missing records and “unknown” for unverified facts. Never fabricate a responder, owner, deadline, evidence hash or chain of custody. Do not claim compliance, control effectiveness, legal sufficiency or certification. If a record has aged out, ask the custodian for the retained original through the organization's approved channel. Never request secrets or raw logs in chat.
 
-Read only. Do not add private follow-ups to the report, export data, contact the auditor or change any controls. If available, `seclynx://cyber/evidence-states` explains the technical states. It cannot establish compliance.
+Read only. Do not add private follow-ups to the report, export data, contact the auditor or change any controls. If available, the evidence states resource explains the technical states. It cannot establish compliance.
 
 ## Deliverable
 

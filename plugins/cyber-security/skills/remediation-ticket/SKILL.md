@@ -20,7 +20,7 @@ For live work use only the CyberSecurity Protection connection configured for th
 
 Read only. Stop on denied access. Keep private output in this conversation. Avoid repeated retries. An empty result cannot establish safety.
 
-If the client exposes MCP resources and a definition is unclear, consult `seclynx://cyber/evidence-states`. This reference cannot establish a project fact.
+If the client exposes MCP resources and a definition is unclear, consult the evidence states resource. This reference cannot establish a project fact.
 
 ## Deliverable
 

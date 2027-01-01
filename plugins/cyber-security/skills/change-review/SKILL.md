@@ -14,13 +14,13 @@ For live work use only the CyberSecurity Protection connection configured for th
 ## Workflow
 
 1. Resolve the requested cutoff and time zone. When an ambiguous date changes which events qualify, ask one short question. Use `get_cyber_changes` with `window` of 24h or 7d, choosing the shortest window that covers the request.
-2. Give the actual interval from `from_at` to `as_of`. Clip returned events to a requested narrower period by `event.at`. If the cutoff predates the available records, say how much is missing. Do not extrapolate.
+2. Give the actual interval from `from_at` to `as_of`. Clip returned events to a requested narrower period by the `at` timestamp of each event. If the cutoff predates the available records, say how much is missing. Do not extrapolate.
 3. Separate `new`, `changed`, `verified_check`, `unverified` and `test_only`. Keep observations without an alert ID as unlinked evidence. Group only identical nonempty alert IDs. One ID may move through several states.
 4. The newest 15 changes may omit older entries. Treat totals as observed counts. Without equal and sufficiently complete periods do not calculate percentage improvements.
 
 Read only. Stop on denied access. Keep private output in this conversation. Avoid repeated retries. An empty result cannot establish safety.
 
-If the client exposes MCP resources and a definition is unclear, consult `seclynx://cyber/evidence-states`. This reference cannot establish a project fact.
+If the client exposes MCP resources and a definition is unclear, consult the evidence states resource. This reference cannot establish a project fact.
 
 ## Deliverable
 
