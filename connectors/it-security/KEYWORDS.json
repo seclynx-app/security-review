@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "product": "IT Security by SecLynx",
+  "version": "1.0.0",
+  "type": "MCP connector",
+  "endpoint": "https://seclynx.com/mcp/it-security",
+  "guide": "https://seclynx.com/connect/it-security",
+  "counts": {
+    "queries": 70,
+    "skills": 14,
+    "exact_in_listing_copy": 22
+  },
+  "listing_phrases": [
+    "IT security",
+    "small business IT security",
+    "IT security checkup",
+    "endpoint security",
+    "endpoint protection",
+    "IT asset management",
+    "disk encryption",
+    "patch management",
+    "patch compliance",
+    "MFA",
+    "MFA enrollment",
+    "identity and access management",
+    "IT help desk",
+    "ticket backlog",
+    "employee offboarding",
+    "lost laptop",
+    "backup readiness",
+    "restore evidence",
+    "password reset safeguards",
+    "device policies",
+    "weekly IT security report",
+    "two-step verification"
+  ],
+  "skills": [
+    {
+      "skill": "get-it-security-example",
+      "tool": "get_it_security_example",
+      "sample": "Show a sample IT security report for a small business.",
+      "terms": [
+        "IT security",
+        "small business IT security",
+        "IT security checkup",
+        "IT security example",
+        "IT operations briefing"
+      ],
+      "expected": "Fictional only. Separate the fleet range from the four missing patch outcomes."
+    },
+    {
+      "skill": "measure-endpoint-coverage",
+      "tool": "measure_endpoint_coverage",
+      "sample": "Of 100 laptops, 92 are managed and 88 encrypted. How many lack at least one control?",
+      "terms": [
+        "endpoint security",
+        "endpoint protection",
+        "IT asset management",
+        "disk encryption",
+        "laptop security",
+        "device management"
+      ],
+      "expected": "For 100 devices with 92 managed and 88 encrypted, report 12–20 missing at least one control. With 83 covered by both, report 17 and three with neither."
+    },
+    {
+      "skill": "reconcile-patch-compliance",
+      "tool": "reconcile_patch_compliance",
+      "sample": "60 endpoints were due, 48 verified, six installed but unverified and two exempt. What remains?",
+      "terms": [
+        "patch management",
+        "patch compliance",
+        "update verification",
+        "patch exceptions",
+        "endpoint patching"
+      ],
+      "expected": "For 60 due, 48 verified, six pending and two exempt, report 80% verified, 12 unverified and four unexplained."
+    },
+    {
+      "skill": "compare-it-coverage",
+      "tool": "compare_it_coverage",
+      "sample": "Coverage went from 90 of 100 to 185 of 200 using the same rules. Did our backlog improve?",
+      "terms": [
+        "IT metrics",
+        "security coverage trends",
+        "endpoint compliance trend",
+        "coverage comparison"
+      ],
+      "expected": "For 90/100 versus 185/200, report a 2.5 percentage point increase and five additional gaps."
+    },
+    {
+      "skill": "measure-mfa-enforcement",
+      "tool": "measure_mfa_enforcement",
+      "sample": "Of 85 staff accounts, 80 are enrolled and 73 have enforced MFA. How many more do we need for 95%?",
+      "terms": [
+        "MFA",
+        "multifactor authentication",
+        "MFA enforcement",
+        "MFA enrollment",
+        "identity and access management",
+        "workforce security"
+      ],
+      "expected": "For a 95% target on 85 accounts with 73 enforced, eight additional accounts need enforcement."
+    },
+    {
+      "skill": "review-it-service-backlog",
+      "tool": "review_it_service_backlog",
+      "sample": "We began with 24 tickets, received eight and closed 12 this week. How long to catch up?",
+      "terms": [
+        "IT help desk",
+        "IT service desk",
+        "ticket backlog",
+        "IT support capacity",
+        "security ticket queue"
+      ],
+      "expected": "The weekly example ends with 20 open and five more weeks at constant throughput."
+    },
+    {
+      "skill": "plan-it-security",
+      "tool": "plan_it_security",
+      "sample": "Create an IT security checklist. Inventory is current but staff departures are unverified.",
+      "terms": [
+        "IT security checklist",
+        "IT risk assessment",
+        "IT security plan",
+        "IT security review",
+        "information technology security"
+      ],
+      "expected": "Prioritize staff departures, distinguish unknown from missing and identify the responsible role."
+    },
+    {
+      "skill": "review-it-offboarding",
+      "tool": "review_it_offboarding",
+      "sample": "An employee left. Sign-in is disabled but sessions and app access are unknown. What remains?",
+      "terms": [
+        "employee offboarding",
+        "user offboarding",
+        "access revocation",
+        "SaaS access review",
+        "employee exit checklist"
+      ],
+      "expected": "Disabled sign-in leaves sessions, independent apps, data transfer and equipment to review."
+    },
+    {
+      "skill": "triage-lost-device",
+      "tool": "triage_lost_device",
+      "sample": "A managed laptop is missing. Disk encryption is unknown. What should IT verify first?",
+      "terms": [
+        "lost laptop",
+        "lost phone",
+        "lost device",
+        "help desk incident response",
+        "IT incident handoff"
+      ],
+      "expected": "Produce an unsent escalation. No device actions or personal identifiers."
+    },
+    {
+      "skill": "check-it-backup-readiness",
+      "tool": "check_it_backup_readiness",
+      "sample": "Backups ran last night. We have no recent restore evidence. Are we ready?",
+      "terms": [
+        "backup readiness",
+        "backup security",
+        "restore evidence",
+        "IT disaster recovery",
+        "backup verification"
+      ],
+      "expected": "Distinguish a completed backup from a validated restore and request missing evidence."
+    },
+    {
+      "skill": "review-help-desk-reset",
+      "tool": "review_help_desk_reset",
+      "sample": "Someone wants an urgent MFA reset and identity verification is incomplete. What should the help desk do?",
+      "terms": [
+        "password reset safeguards",
+        "MFA reset",
+        "help desk security",
+        "account recovery",
+        "identity verification"
+      ],
+      "expected": "Pause the request pending identity checks. No credential collection or reset."
+    },
+    {
+      "skill": "review-remote-work-security",
+      "tool": "review_remote_work_security",
+      "sample": "Prepare a remote work security checklist for our team.",
+      "terms": [
+        "remote work security",
+        "work from home security",
+        "remote access review",
+        "device policies"
+      ],
+      "expected": "Cover managed equipment, software support, approved access, screen locks and loss reporting."
+    },
+    {
+      "skill": "build-weekly-it-report",
+      "tool": "build_weekly_it_report",
+      "sample": "Draft our weekly IT security report. Two departures are unverified, seven patches overdue and one restore test late.",
+      "terms": [
+        "weekly IT security report",
+        "IT security reporting",
+        "IT operations report",
+        "IT action plan",
+        "weekly security checklist"
+      ],
+      "expected": "Provide owners and evidence for reported issues. Omitted queues remain unknown. Do not sum overlapping populations."
+    },
+    {
+      "skill": "get-it-operations-status",
+      "tool": "get_it_operations_status",
+      "sample": "What do our latest saved Workspace and backup checks tell us?",
+      "terms": [
+        "Google Workspace security",
+        "two-step verification",
+        "Google Workspace MFA",
+        "Amazon RDS encryption",
+        "RDS backup retention"
+      ],
+      "expected": "Without a selected project, offer setup and free planning. Otherwise separate stale, missing and reported data and state the Workspace lag."
+    }
+  ]
+}
