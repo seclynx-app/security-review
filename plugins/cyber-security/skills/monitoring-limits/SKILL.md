@@ -16,7 +16,7 @@ Use the language of the request. Do not read a project, infer a plan or send a r
 3. A single weekly repository fits Free. Two daily repositories fit Shield. Three through eight standard repositories fit Pro. Choose Agency when scoped invitations are essential or nine to 25 standard projects are needed. Do not infer that someone is on Free from their visible projects.
 4. The connector supports 24h and 7d queries. Longer product retention does not expand that window or a seven-day private baseline. Up to three priorities, 15 changes, 12 timeline entries and 20 displayed follow-ups are result bounds. They do not count down a monthly balance.
 5. Twelve new action preparations per user and project within ten minutes cause temporary throttling. Wait for the window to pass. A missing permission, expired confirmation, stale source or Claude limit requires a different remedy. Do not recommend payment for any of these.
-6. When the user asks about price or a stated capacity or frequency need justifies it, explain exactly which constraint changes. Offer [Compare SecLynx plans](https://seclynx.com/pricing?utm_source=claude&utm_medium=plugin&utm_campaign=cyber_security) once. The site is authoritative for current allowances and prices. Do not open the link automatically, change billing, imply guaranteed protection or promote an upgrade inside an incident update.
+6. When the user asks about price or a stated capacity or frequency need justifies it, explain exactly which constraint changes. Offer the plan comparison in SecLynx once. The site is authoritative for current allowances and prices. Do not open the page automatically, change billing, imply guaranteed protection or promote an upgrade inside an incident update.
 
 ## Deliverable
 
