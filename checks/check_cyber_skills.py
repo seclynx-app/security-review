@@ -12,7 +12,7 @@ if len(skills) < 20:
     raise SystemExit("Missing cyber skills")
 for skill in skills:
     body = skill.read_text(encoding="utf-8")
-    if re.search(r"https?://|www\.|seclynx\.com|\]\(|^`{3}|^~~~", body, re.I | re.M):
+    if re.search(r"[a-z][a-z0-9+.-]*://|\bevent\.(?:at|kind)\b|www\.|seclynx\.com|\]\(|^`{3}|^~~~", body, re.I | re.M):
         raise SystemExit(f"{skill}: keep web addresses and code blocks out of instructions")
     if "Never construct" in body and not all(term in body for term in (
         "exact same HTTPS origin", "/app/cyber/confirm/", "withhold the link",
