@@ -22,6 +22,12 @@
       "source": "./plugins/data-security",
       "description": "Data security, database access, storage and backup evidence review for an authorized SecLynx project.",
       "version": "1.0.2"
+    },
+    {
+      "name": "seclynx-security-audit-protection",
+      "source": "./plugins/security-audit-protection",
+      "description": "Run a security audit, track remediation and review ongoing website protection with SecLynx. Check evidence freshness, alert delivery, monitoring gaps and incident readiness.",
+      "version": "1.0.0"
     }
   ],
   "metadata": {

@@ -1,0 +1,36 @@
+{
+  "name": "seclynx-security-audit-protection",
+  "displayName": "Security Audit & Ongoing Protection",
+  "version": "1.0.0",
+  "description": "Run a security audit, track remediation and review ongoing website protection with SecLynx. Check evidence freshness, alert delivery, monitoring gaps and incident readiness.",
+  "author": {
+    "name": "SecLynx",
+    "url": "https://seclynx.com",
+    "email": "info@seclynx.com"
+  },
+  "homepage": "https://seclynx.com/connect/audit",
+  "repository": "https://github.com/seclynx-app/security-review",
+  "license": "LicenseRef-SecLynx-Plugin",
+  "keywords": [
+    "security audit",
+    "ongoing protection",
+    "security monitoring",
+    "audit evidence",
+    "remediation tracking",
+    "website protection",
+    "audit report",
+    "access review",
+    "incident response",
+    "audit readiness",
+    "ISO 27001",
+    "SOC 2",
+    "NIST CSF",
+    "disaster recovery",
+    "vendor security review"
+  ],
+  "privacyPolicyUrl": "https://seclynx.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://seclynx.com/connect/audit",
+  "documentationUrl": "https://github.com/seclynx-app/security-review/tree/main/plugins/security-audit-protection",
+  "termsOfServiceUrl": "https://seclynx.com/terms"
+}

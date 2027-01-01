@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "seclynx-audit": {
+      "type": "http",
+      "url": "https://seclynx.com/mcp/audit"
+    },
+    "seclynx-websites": {
+      "type": "http",
+      "url": "https://seclynx.com/mcp/websites"
+    }
+  }
+}
